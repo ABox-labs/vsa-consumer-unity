@@ -1,13 +1,13 @@
 # vsa-consumer-unity
 
-A Unity 6000.6 project that installs the UPM package `com.umpire.unity` ([vsa-unity](https://github.com/MgCohen/vsa-unity)) from its git URL. It holds only a copy of the dice sample of vsa-unity. It is the install check of the package.
+A Unity 6000.6 project that installs the UPM package `com.umpire.unity` ([vsa-unity](https://github.com/abox-labs/vsa-unity)) from its git URL. It holds only a copy of the dice sample of vsa-unity. It is the install check of the package.
 
 ## Install
 
 `Packages/manifest.json` has the git URL with the package folder and a release tag:
 
 ```json
-"com.umpire.unity": "https://github.com/MgCohen/vsa-unity.git?path=/Packages/com.umpire.unity#v0.1.0-preview.29"
+"com.umpire.unity": "https://github.com/abox-labs/vsa-unity.git?path=/Packages/com.umpire.unity#v0.1.0-preview.29"
 ```
 
 To test another version of the package, change the part after `#` to a commit, a branch or a tag. Unity installs the package again when the manifest changes.
